@@ -1,0 +1,10 @@
+admin
+backup
+dev
+upload
+config
+.git
+robots.txt
+sitemap.xml
+index.php
+login
